@@ -1,0 +1,18 @@
+.admin-button {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: #2563eb; /* Blue */
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px; /* Fully rounded */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.3s ease;
+}
+
+.admin-button:hover {
+  background-color: #1d4ed8; /* Darker blue */
+}
